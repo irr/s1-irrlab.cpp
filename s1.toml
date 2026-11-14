@@ -15,17 +15,17 @@ max_output_tokens = 32768                  # optional; clamps the client's max_t
 
 # Light model: receives everything else.
 [flash]
-base_url = "http://192.168.1.209:8000/v1" # irrlab.ai NVIDIA DGX Spark vLLM
-model    = "Qwen/Qwen3.8-Flash-Next"
+base_url = "http://192.168.1.209:18191/v1" # irrlab.ai NVIDIA DGX Spark (TensorFold)
+model    = "DeepSeek-v4.1-Flash-1017-heretic-tf"
 max_output_tokens = 32768
 
 # System One decision model (clef-flash, Jev, ...) consulted before every routing choice.
 [decider]
-url = "http://192.168.1.198:8000/v1/decisions"
+url = "http://192.168.1.198:8888/v1/decisions"
 model           = "clef-flash"
 # api_key         = "{env:JEV_API_KEY}"   # optional
 timeout_ms      = 3000
-threshold       = 0.5    # route to top when p(top) >= threshold
+threshold       = 0.8    # route to top when p(top) >= threshold
 on_error        = "ha"   # when the decider is unusable: top | flash | fail (503) | ha
                          # ha = use top, and retry on the other tier if a model fails
 sticky_ttl_secs = 0      # reuse a decision across one user turn's tool loop; 0 = always ask, n = secs
