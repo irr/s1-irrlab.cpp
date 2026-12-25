@@ -1,5 +1,7 @@
 # s1-irrlab
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 A local proxy for coding agents that sends every LLM request to either a **top** model or a
 **flash** model. A [System One](https://huggingface.co/Cloudflare/clef-flash) decision model
 (clef-flash, Jev) judges whether the agent's next turn is routine coding work or demanding
@@ -373,4 +375,4 @@ make fmt   # clang-format -i over src/ and tests/ (needs clang-format installed)
 
 ## License
 
-MITNC-1.0 ("No Claude") — see [LICENSE](LICENSE).
+Released under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Permissive MIT-style rights (use, copy, modify, merge, publish, distribute, sublicense, and/or sell, including commercial and research use) are granted to everyone except Excluded Parties as defined in Section 2 of [`LICENSE`](LICENSE).
