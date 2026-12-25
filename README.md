@@ -370,3 +370,7 @@ make fmt   # clang-format -i over src/ and tests/ (needs clang-format installed)
 | `.vscode/` | VS Code build + debug configuration (any of the two debuggers) |
 | `s1.example.toml` | config template with example providers to paste under a tier |
 | `Makefile` | build, debug, run, sample, test, vet, install |
+
+## License
+
+MITNC-1.0 ("No Claude") — see [LICENSE](LICENSE).
